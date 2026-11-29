@@ -34,7 +34,7 @@
     "@nolebase/vitepress-plugin-highlight-targeted-heading": "^2.21.1",
     "@nolebase/vitepress-plugin-page-properties": "^2.21.1",
     "@vueuse/core": "^15.0.0",
-    "@waline/client": "^3.16.2",
+    "@waline/client": "^3.16.3",
     "markdownlint-cli2": "^0.24.2",
     "medium-zoom": "^1.1.2",
     "nprogress-v2": "^1.1.10",
