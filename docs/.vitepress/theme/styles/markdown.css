@@ -77,6 +77,10 @@ iframe[src*='player.bilibili.com'] {
   position: absolute;
   left: -2rem;
   font-size: 5rem;
+  /* VitePress 2.0.0-alpha.20 起 h2 的 line-height 改为无单位值（1.3333333），
+     会按本伪元素自身 5rem 字号计算行高（约 107px），把数字挤到标题下方。
+     显式固定行高为 32px（即旧版 h2 的行高），使数字重新与标题垂直居中对齐。 */
+  line-height: 2rem;
   font-weight: 700;
   z-index: -1;
   opacity: 0.05;
