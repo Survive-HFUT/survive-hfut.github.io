@@ -34,22 +34,22 @@ importers:
         version: 1.2.1(markdown-it@15.0.3)
       '@nolebase/markdown-it-unlazy-img':
         specifier: ^2.21.1
-        version: 2.21.1(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(markdown-it@15.0.3)(terser@5.50.0)
+        version: 2.21.1(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(markdown-it@15.0.3)(terser@5.50.0)
       '@nolebase/vitepress-plugin-enhanced-mark':
         specifier: ^2.21.1
-        version: 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))
+        version: 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))
       '@nolebase/vitepress-plugin-git-changelog':
         specifier: ^2.21.1
-        version: 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
+        version: 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
       '@nolebase/vitepress-plugin-highlight-targeted-heading':
         specifier: ^2.21.1
-        version: 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))
+        version: 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))
       '@nolebase/vitepress-plugin-page-properties':
         specifier: ^2.21.1
-        version: 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
+        version: 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
       '@vueuse/core':
-        specifier: ^15.0.0
-        version: 15.0.0(vue@3.5.46(typescript@6.0.3))
+        specifier: ^15.1.0
+        version: 15.1.0(vue@3.5.46(typescript@6.0.3))
       '@waline/client':
         specifier: ^3.16.3
         version: 3.16.3(typescript@6.0.3)
@@ -69,8 +69,8 @@ importers:
         specifier: ^1.6.0
         version: 1.6.0
       remove-markdown:
-        specifier: ^0.8.1
-        version: 0.8.1
+        specifier: ^0.8.2
+        version: 0.8.2
       simple-git:
         specifier: ^3.28.0
         version: 3.36.0(supports-color@7.2.0)
@@ -79,10 +79,10 @@ importers:
         version: 6.0.3
       vite-plugin-pwa:
         specifier: ^2.0.0
-        version: 2.0.0(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0))(workbox-build@7.4.1(supports-color@7.2.0))(workbox-window@7.4.1)
+        version: 2.0.0(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0))(workbox-build@7.4.1(supports-color@7.2.0))(workbox-window@7.4.1)
       vitepress:
         specifier: ^2.0.0-alpha.21
-        version: 2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
+        version: 2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
       vitepress-markdown-timeline:
         specifier: ^1.2.2
         version: 1.2.2
@@ -94,13 +94,13 @@ importers:
         version: 1.0.1(typescript@6.0.3)
       vitepress-plugin-pagefind:
         specifier: ^0.4.27
-        version: 0.4.27(pagefind@1.6.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
+        version: 0.4.27(pagefind@1.6.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
       vitepress-plugin-rss:
         specifier: ^0.4.6
-        version: 0.4.6(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))
+        version: 0.4.6(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))
       vitepress-plugin-tabs:
         specifier: ^0.9.1
-        version: 0.9.1(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
+        version: 0.9.1(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
       vitepress-sidebar:
         specifier: ^1.41.0
         version: 1.41.0
@@ -112,8 +112,8 @@ importers:
         specifier: 2.5.1
         version: 2.5.1(supports-color@7.2.0)
       '@types/node':
-        specifier: ^26.6.6
-        version: 26.6.6
+        specifier: ^26.6.11
+        version: 26.6.11
       '@types/remove-markdown':
         specifier: ^0.3.4
         version: 0.3.4
@@ -1949,8 +1949,8 @@ packages:
   '@types/ms@2.1.0':
     resolution: {integrity: sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==}
 
-  '@types/node@26.6.6':
-    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@types/remove-markdown@0.3.4':
     resolution: {integrity: sha512-i753EH/p02bw7bLlpfS/4CV1rdikbGiLabWyVsAvsFid3cA5RNU1frG7JycgY+NSnFwtoGlElvZVceCytecTDA==}
@@ -1969,6 +1969,9 @@ packages:
 
   '@types/web-bluetooth@0.0.21':
     resolution: {integrity: sha512-oIQLCGWtcFZy2JW77j9k8nHzAOpqMHLQejDA48XXMWH6tjCQHz5RCFz1bzsmROyL6PUm+LLnUiI4BCn221inxA==}
+
+  '@types/web-bluetooth@0.0.22':
+    resolution: {integrity: sha512-4O7kU0Ut0irZvFyk3EvgDrzFYBQI80Puhkb65I7eV6WTZX4iOo5zoDrEfjDBRB7x5Stz31csoHO4hAjSiRTALw==}
 
   '@ungap/structured-clone@1.4.0':
     resolution: {integrity: sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ==}
@@ -2043,6 +2046,12 @@ packages:
     peerDependencies:
       vue: ^3.5.0
 
+  '@vueuse/core@15.1.0':
+    resolution: {integrity: sha512-OuZ5ecLw/sikX0HFjlJM/p/PkfL0567Ntfov9G0jYlw92QqZpPVikZOoB1Mpe4unZ+7E/QQ+uFpEgAjj2FYRbw==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      vue: ^3.5.0
+
   '@vueuse/integrations@15.0.0':
     resolution: {integrity: sha512-uWC1608pEocJPeRk1IqrEA3uYHhAGTJNibcMAdxgdK2Sy2Hypc6b+VdNO9KekCxyPc4VXK8SKDp8vsXefR/ZFg==}
     engines: {node: '>=22'}
@@ -2090,8 +2099,18 @@ packages:
     resolution: {integrity: sha512-sfWE5LADAKJ0KnjtGliMdSN8Ij/L7uP6rXIZlgPloAI4zvvefbw6H5Lt7KJA6RqQOYgVqWF5Guj50HHMIzygBg==}
     engines: {node: '>=22'}
 
+  '@vueuse/metadata@15.1.0':
+    resolution: {integrity: sha512-yHKFelRTdQdp7vdjXXEw68Wh9v8OgyxWm1v1aHbGM6Z4qbqHhB6QgB8MTNB76pZYh22wPeALCdr8qjShlxPBHA==}
+    engines: {node: '>=22'}
+
   '@vueuse/shared@15.0.0':
     resolution: {integrity: sha512-vbNXhGrbV53xPOMSyOzMHQRvhMgZf7oNDw2RChUetVxwTIEkInQ1joZ9JbT0G3z2n2AJNjvmCWeM9ySYrnvogA==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      vue: ^3.5.0
+
+  '@vueuse/shared@15.1.0':
+    resolution: {integrity: sha512-JAbQLO+vOULt8MPR4oRbvstBuztTTMIX4LOfCGeBvp9JSgj5OppZDing3gKDrmlyUQvYYFSPIX4dxkfJgdsxWQ==}
     engines: {node: '>=22'}
     peerDependencies:
       vue: ^3.5.0
@@ -3714,8 +3733,8 @@ packages:
     resolution: {integrity: sha512-NgRBy2Nx/bE+9F27nVHnqcN5HjyLmecqsqx2PJHu3/IEtADD4WuxuXIVExD5PoSDFVrl78dOonfcOe5O+5nbzQ==}
     hasBin: true
 
-  remove-markdown@0.8.1:
-    resolution: {integrity: sha512-vMYUaV+6fFY0IbO7sig/ZaZM3Kj/jZV8/TEqan/dR/U25AGGPKnM6j0SwljWH9uN0ph+F5w8DJ91IQOyKqb1yw==}
+  remove-markdown@0.8.2:
+    resolution: {integrity: sha512-lZBs7HfhILqKdgzzHapvvZx8PzgrQhlVWAr+8Mj957hzEBx90IWasOnOs5pSMvvw5IQCbCY5h710u15U8lKt1Q==}
 
   require-from-string@2.0.2:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
@@ -5489,12 +5508,12 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.1
 
-  '@nolebase/markdown-it-unlazy-img@2.21.1(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(markdown-it@15.0.3)(terser@5.50.0)':
+  '@nolebase/markdown-it-unlazy-img@2.21.1(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(markdown-it@15.0.3)(terser@5.50.0)':
     dependencies:
       colorette: 2.0.20
       markdown-it: 15.0.3
       tinyglobby: 0.2.17
-      vite: 8.4.0(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0)
+      vite: 8.4.0(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0)
     transitivePeerDependencies:
       - '@types/node'
       - '@vitejs/devtools'
@@ -5509,26 +5528,26 @@ snapshots:
       - tsx
       - yaml
 
-  '@nolebase/ui@2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))':
+  '@nolebase/ui@2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@iconify-json/octicon': 1.2.39
       less: 4.9.1(supports-color@7.2.0)
-      vitepress: 2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
+      vitepress: 2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
       vue: 3.5.46(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
-  '@nolebase/vitepress-plugin-enhanced-mark@2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))':
+  '@nolebase/vitepress-plugin-enhanced-mark@2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))':
     dependencies:
       less: 4.9.1(supports-color@7.2.0)
-      vitepress: 2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
+      vitepress: 2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
-  '@nolebase/vitepress-plugin-git-changelog@2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))':
+  '@nolebase/vitepress-plugin-git-changelog@2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@iconify-json/octicon': 1.2.39
-      '@nolebase/ui': 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
+      '@nolebase/ui': 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
       colorette: 2.0.20
       date-fns: 4.4.0
       defu: 6.1.7
@@ -5538,28 +5557,28 @@ snapshots:
       gray-matter: 4.0.3
       less: 4.9.1(supports-color@7.2.0)
       uncrypto: 0.1.3
-      vitepress: 2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
+      vitepress: 2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
       - vue
 
-  '@nolebase/vitepress-plugin-highlight-targeted-heading@2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))':
+  '@nolebase/vitepress-plugin-highlight-targeted-heading@2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))':
     dependencies:
       less: 4.9.1(supports-color@7.2.0)
-      vitepress: 2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
+      vitepress: 2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
-  '@nolebase/vitepress-plugin-page-properties@2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))':
+  '@nolebase/vitepress-plugin-page-properties@2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@iconify-json/icon-park-outline': 1.2.4
       '@iconify-json/octicon': 1.2.39
-      '@nolebase/ui': 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
+      '@nolebase/ui': 2.21.1(supports-color@7.2.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3))
       date-fns: 4.4.0
       gray-matter: 4.0.3
       less: 4.9.1(supports-color@7.2.0)
       uuid: 13.0.2
-      vitepress: 2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
+      vitepress: 2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
       - vue
@@ -6133,7 +6152,7 @@ snapshots:
 
   '@types/ms@2.1.0': {}
 
-  '@types/node@26.6.6':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
 
@@ -6149,6 +6168,8 @@ snapshots:
 
   '@types/web-bluetooth@0.0.21': {}
 
+  '@types/web-bluetooth@0.0.22': {}
+
   '@ungap/structured-clone@1.4.0': {}
 
   '@upsetjs/venn.js@2.0.0':
@@ -6156,10 +6177,10 @@ snapshots:
       d3-selection: 3.0.0
       d3-transition: 3.0.1(d3-selection@3.0.0)
 
-  '@vitejs/plugin-vue@6.0.11(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0))(vue@3.5.46(typescript@6.0.3))':
+  '@vitejs/plugin-vue@6.0.11(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0))(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 8.4.0(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0)
+      vite: 8.4.0(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0)
       vue: 3.5.46(typescript@6.0.3)
 
   '@vue/compiler-core@3.5.42':
@@ -6270,6 +6291,13 @@ snapshots:
       '@vueuse/shared': 15.0.0(vue@3.5.46(typescript@6.0.3))
       vue: 3.5.46(typescript@6.0.3)
 
+  '@vueuse/core@15.1.0(vue@3.5.46(typescript@6.0.3))':
+    dependencies:
+      '@types/web-bluetooth': 0.0.22
+      '@vueuse/metadata': 15.1.0
+      '@vueuse/shared': 15.1.0(vue@3.5.46(typescript@6.0.3))
+      vue: 3.5.46(typescript@6.0.3)
+
   '@vueuse/integrations@15.0.0(focus-trap@8.2.6)(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@vueuse/core': 15.0.0(vue@3.5.46(typescript@6.0.3))
@@ -6280,7 +6308,13 @@ snapshots:
 
   '@vueuse/metadata@15.0.0': {}
 
+  '@vueuse/metadata@15.1.0': {}
+
   '@vueuse/shared@15.0.0(vue@3.5.46(typescript@6.0.3))':
+    dependencies:
+      vue: 3.5.46(typescript@6.0.3)
+
+  '@vueuse/shared@15.1.0(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       vue: 3.5.46(typescript@6.0.3)
 
@@ -6288,7 +6322,7 @@ snapshots:
 
   '@waline/client@3.16.3(typescript@6.0.3)':
     dependencies:
-      '@vueuse/core': 15.0.0(vue@3.5.46(typescript@6.0.3))
+      '@vueuse/core': 15.1.0(vue@3.5.46(typescript@6.0.3))
       '@waline/api': 1.1.3
       '@webc.site/math': 0.1.41
       autosize: 6.0.1
@@ -8258,7 +8292,7 @@ snapshots:
     dependencies:
       jsesc: 3.1.0
 
-  remove-markdown@0.8.1: {}
+  remove-markdown@0.8.2: {}
 
   require-from-string@2.0.2: {}
 
@@ -8801,18 +8835,18 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite-plugin-pwa@2.0.0(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0))(workbox-build@7.4.1(supports-color@7.2.0))(workbox-window@7.4.1):
+  vite-plugin-pwa@2.0.0(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0))(workbox-build@7.4.1(supports-color@7.2.0))(workbox-window@7.4.1):
     dependencies:
       debug: 4.4.3(supports-color@7.2.0)
       pretty-bytes: 6.1.1
       tinyglobby: 0.2.17
-      vite: 8.4.0(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0)
+      vite: 8.4.0(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0)
       workbox-build: 7.4.1(supports-color@7.2.0)
       workbox-window: 7.4.1
     transitivePeerDependencies:
       - supports-color
 
-  vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0):
+  vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -8820,7 +8854,7 @@ snapshots:
       rolldown: 1.3.4
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
       esbuild: 0.28.1
       fsevents: 2.3.3
       less: 4.9.1(supports-color@7.2.0)
@@ -8842,26 +8876,26 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  vitepress-plugin-pagefind@0.4.27(pagefind@1.6.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3)):
+  vitepress-plugin-pagefind@0.4.27(pagefind@1.6.0)(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3)):
     dependencies:
       '@sugarat/theme-shared': 0.1.0
-      '@vueuse/core': 15.0.0(vue@3.5.46(typescript@6.0.3))
+      '@vueuse/core': 15.1.0(vue@3.5.46(typescript@6.0.3))
       javascript-stringify: 2.1.0
       pagefind: 1.6.0
-      vitepress: 2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
+      vitepress: 2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
       vue: 3.5.46(typescript@6.0.3)
 
-  vitepress-plugin-rss@0.4.6(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)):
+  vitepress-plugin-rss@0.4.6(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)):
     dependencies:
       '@sugarat/theme-shared': 0.1.0
       feed: 5.2.1
       markdown-it-container: 4.0.0
       sharp: 0.34.5
-      vitepress: 2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
+      vitepress: 2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
 
-  vitepress-plugin-tabs@0.9.1(vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3)):
+  vitepress-plugin-tabs@0.9.1(vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3))(vue@3.5.46(typescript@6.0.3)):
     dependencies:
-      vitepress: 2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
+      vitepress: 2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3)
       vue: 3.5.46(typescript@6.0.3)
 
   vitepress-sidebar@1.41.0:
@@ -8870,7 +8904,7 @@ snapshots:
       gray-matter: 4.0.3
       qsu: 1.100.0
 
-  vitepress@2.0.0-alpha.21(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3):
+  vitepress@2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(postcss@8.5.28)(terser@5.50.0)(typescript@6.0.3):
     dependencies:
       '@docsearch/css': 4.7.1
       '@docsearch/js': 4.7.1
@@ -8878,16 +8912,16 @@ snapshots:
       '@iconify-json/simple-icons': 1.2.103
       '@shikijs/transformers': 4.6.0
       '@types/markdown-it': 14.2.0
-      '@vitejs/plugin-vue': 6.0.11(vite@8.4.0(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0))(vue@3.5.46(typescript@6.0.3))
+      '@vitejs/plugin-vue': 6.0.11(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0))(vue@3.5.46(typescript@6.0.3))
       '@vue/devtools-api': 8.2.1
       '@vue/shared': 3.5.44
-      '@vueuse/core': 15.0.0(vue@3.5.46(typescript@6.0.3))
+      '@vueuse/core': 15.1.0(vue@3.5.46(typescript@6.0.3))
       '@vueuse/integrations': 15.0.0(focus-trap@8.2.6)(vue@3.5.46(typescript@6.0.3))
       focus-trap: 8.2.6
       mark.js: 8.11.1
       minisearch: 7.2.0
       shiki: 4.6.0
-      vite: 8.4.0(@types/node@26.6.6)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0)
+      vite: 8.4.0(@types/node@26.6.11)(esbuild@0.28.1)(less@4.9.1(supports-color@7.2.0))(terser@5.50.0)
       vue: 3.5.46(typescript@6.0.3)
     optionalDependencies:
       postcss: 8.5.28
