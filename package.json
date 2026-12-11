@@ -14,10 +14,10 @@
   },
   "devDependencies": {
     "@lint-md/cli": "2.5.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/remove-markdown": "^0.3.4",
     "husky": "^9.1.7",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "dependencies": {
     "@actions/core": "^3.0.1",
@@ -33,14 +33,14 @@
     "@nolebase/vitepress-plugin-git-changelog": "^2.21.1",
     "@nolebase/vitepress-plugin-highlight-targeted-heading": "^2.21.1",
     "@nolebase/vitepress-plugin-page-properties": "^2.21.1",
-    "@vueuse/core": "^15.0.0",
+    "@vueuse/core": "^15.1.0",
     "@waline/client": "^3.16.3",
     "markdownlint-cli2": "^0.24.2",
     "medium-zoom": "^1.1.2",
     "nprogress-v2": "^1.1.10",
-    "octokit": "^5.0.5",
+    "octokit": "^5.0.7",
     "pagefind": "^1.6.0",
-    "remove-markdown": "^0.8.1",
+    "remove-markdown": "^0.8.3",
     "simple-git": "^3.28.0",
     "typescript": "^6.0.3",
     "vite-plugin-pwa": "^2.0.0",
@@ -52,6 +52,6 @@
     "vitepress-plugin-rss": "^0.4.6",
     "vitepress-plugin-tabs": "^0.9.1",
     "vitepress-sidebar": "^1.41.0",
-    "vue": "^3.5.46"
+    "vue": "^3.5.47"
   }
 }
