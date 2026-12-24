@@ -22,8 +22,8 @@
 
 == 宣城校区
 
-- [南漪湖餐厅](../../../campus/xc/cafeterias/north.md)
-- [青弋江餐厅](../../../campus/xc/cafeterias/south.md)
+- [北区餐厅](../../../campus/xc/cafeterias/north.md)，原名南漪湖餐厅
+- [南区餐厅](../../../campus/xc/cafeterias/south.md)，原名青弋江餐厅
 
 :::
 
