@@ -155,7 +155,9 @@
 此类民间开发的课表软件目前维护较少，可能存在一些问题。
 :::
 
-### HFUTSpace <Badge text="小程序" /> <Badge text="非官方" type="info"/>
+### HFUTSpace <Badge text="小程序" /> <Badge text="已停止维护" type="danger"/> <Badge text="非官方" type="info"/>
+
+该小程序目前已停止维护，以下内容仅作存档。
 
 - **GitHub**: [hfut-soft-ware/hfut-space-app](https://github.com/hfut-soft-ware/hfut-space-app)
 
