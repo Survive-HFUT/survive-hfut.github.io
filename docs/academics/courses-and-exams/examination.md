@@ -58,25 +58,25 @@
 - [刷题小站](https://course-quiz-lab.github.io/) 内含思政类、创新创业基础等课程的题库
 - [Qbank](https://qbank.junpgle.dev/) 是第三方刷题网站，原名为创新创业基础题库，作者为 [Junpgle](https://github.com/Junpgle)。据项目介绍，截至 2026-12-24 共收录 34 套题库[^7]
 
-:::details Qbank 的题库与功能
+  :::details Qbank 的题库与功能
 
-题库由 14 套内置课程题库和 20 套经审核的社区投稿题库组成。其中内置课程题库含智慧马院题库 7 套，涵盖思政、创新创业、就业指导、传统文化等课程
+  题库由 14 套内置课程题库和 20 套经审核的社区投稿题库组成。其中内置课程题库含智慧马院题库 7 套，涵盖思政、创新创业、就业指导、传统文化等课程
 
-功能包括刷题、背题、智能学习、错题收藏、关键词高亮和易混题对比，可导入 Excel、Word、JSON 格式的自定义题库
+  功能包括刷题、背题、智能学习、错题收藏、关键词高亮和易混题对比，可导入 Excel、Word、JSON 格式的自定义题库
 
-登录后可以在手机、平板和电脑之间同步内置题库的学习进度；自定义题库和跳过设置只保存在当前设备[^7]
+  登录后可以在手机、平板和电脑之间同步内置题库的学习进度；自定义题库和跳过设置只保存在当前设备[^7]
 
-项目源码见 [Junpgle/HFUT-QuestionBank](https://github.com/Junpgle/HFUT-QuestionBank)，作者为 [Junpgle](https://github.com/Junpgle)
+  项目源码见 [Junpgle/HFUT-QuestionBank](https://github.com/Junpgle/HFUT-QuestionBank)，作者为 [Junpgle](https://github.com/Junpgle)
 
-:::
+  :::
 
-Qbank 还提供配套浏览器扩展 [Qbank Collector](https://github.com/Junpgle/Qbank-Collector)，可采集学习通、雨课堂已完成的自测或作业结果，整理后导入个人题库或投稿至 Qbank。可在 [Edge 扩展商店](https://microsoftedge.microsoft.com/addons/detail/lpbandjcmlkapodkdlblpeihiglkihdi) 安装。
+  Qbank 还提供配套浏览器扩展 [Qbank Collector](https://github.com/Junpgle/Qbank-Collector)，可采集学习通、雨课堂已完成的自测或作业结果，整理后导入个人题库或投稿至 Qbank。可在 [Edge 扩展商店](https://microsoftedge.microsoft.com/addons/detail/lpbandjcmlkapodkdlblpeihiglkihdi) 安装。
 
-:::warning Qbank Collector 的使用边界
+  :::warning Qbank Collector 的使用边界
 
-Qbank Collector 仅用于整理学习通、雨课堂中已完成的自测或作业结果，不提供自动答题或考试辅助。不要在正式考试或计分作业中使用，使用时仍需遵守课程和考试要求[^8]。
+  Qbank Collector 仅用于整理学习通、雨课堂中已完成的自测或作业结果，不提供自动答题或考试辅助。不要在正式考试或计分作业中使用，使用时仍需遵守课程和考试要求[^8]。
 
-:::
+  :::
 
 ## 斩杀线
 
